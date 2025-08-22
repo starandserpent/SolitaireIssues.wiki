@@ -1,12 +1,19 @@
 # Star and Serpent Solitaire Wiki
 
-Welcome to the support wiki for **Star and Serpent Solitaire** 🐍
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bb94abce-ed61-475e-b015-01f56bc88cc6" alt="Star and Serpent Solitaire Logo" width="180" />
+</p>
 
-Here you’ll find:
-- 📖 [Game Manual](Game-Manual) – How to play the game  
-- 🛠️ [Troubleshooting & Data Reset](Troubleshooting-&-Data-Reset) – Fix crashes, reset your save  
-- 🎨 [Customization](Customization) – Add custom backgrounds & shaders  
-- ❓ [FAQ](FAQ) – Common questions  
+<p align="center">
+  🐍 Welcome to the support wiki for <b>Star and Serpent Solitaire</b><br>
+  🐍 Tervetuloa <b>Tähti ja Käärme Pasianssin</b> tukiwikiin
+</p>
+
+Here you’ll find / Täältä löydät:
+- 📖 [Game Manual / Peliohje](Game-Manual) – How to play the game / Kuinka pelata  
+- 🛠️ [Troubleshooting & Data Reset / Vianmääritys ja tietojen palautus](Troubleshooting-&-Data-Reset) – Fix crashes, reset your save / Korjaa kaatumiset, nollaa tallennus  
+- 🎨 [Customization / Mukauttaminen](Customization) – Add custom backgrounds & shaders / Lisää omia taustoja ja shadereita  
+- ❓ [FAQ / UKK](FAQ) – Common questions / Usein kysytyt kysymykset  
 
 ---
 
