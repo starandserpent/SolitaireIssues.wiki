@@ -1,28 +1,6 @@
 # Game Manual – English
 
-## 🃏 Overview
-**Star and Serpent Solitaire** is a unique solitaire game inspired by Tarot.  
-Your goal is to build sequences of cards, using both suits and the Major Arcana.
-
-## 🎮 Rules
-- Cards are dealt into a tableau.  
-- You can move cards according to suit and order.  
-- The Major Arcana function as special “wild” elements with unique powers.  
-
-
-  _________ __                                    .___    _________                                  __   
- /   ______/  |______ _______   _____    ____   __| _/   /   _____/ _________________   ____   _____/  |_ 
- \_____  \\   __\__  \\_  __ \  \__  \  /    \ / __ |    \_____  \_/ __ \_  __ \____ \_/ __ \ /    \   __\
- /        \|  |  / __ \|  | \/   / __ \|   |  / /_/ |    /        \  ___/|  | \|  |_> \  ___/|   |  |  |  
-/_______  /|__| (____  |__|     (____  |___|  \____ |   /_______  /\___  |__|  |   __/ \___  |___|  |__|  
-        \/           \/              \/     \/     \/           \/     \/      |__|        \/     \/      
-                       _________      .__  .__  __         .__                                            
-                      /   _____/ ____ |  | |___/  |______  |_________  ____                               
-                      \_____  \ /  _ \|  | |  \   __\__  \ |  \_  __ _/ __ \                              
-                      /        (  <_> |  |_|  ||  |  / __ \|  ||  | \\  ___/                              
-                     /_______  /\____/|____|__||__| (____  |__||__|   \___  >                             
-                             \/                          \/               \/                              
-                         S t a r  a n d  S e r p e n t  S o l i t a i r e
+STAR AND SERPENT SOLITAIRE
                          
 GREETINGS AND WELCOME, FRIEND!
 ------------------------------
@@ -169,30 +147,7 @@ who have the required technical skills.
 
 # Peliohjeet – Suomi
 
-## 🃏 Yleiskuva
-**Tähti ja Käärme Pasianssi** on ainutlaatuinen tarot-kortteihin perustuva pasianssi.  
-Tavoitteesi on rakentaa korttijonoja sekä maittain että Suurten Arkaanien avulla.
-
-## 🎮 Säännöt
-- Kortit jaetaan pöytään.  
-- Voit siirtää kortteja maan ja järjestyksen mukaan.  
-- Suuret Arkana -kortit toimivat erityisinä “jokerina”, joilla on omia sääntöjään.  
-
-              
-___________ o o  .__     __  .__       __          ____  __. o o   o o                                  
-\__    ___/____  |  |___/  |_|__|     |__|____    |    |/ _|____  _____ _______  _____   ____  
-  |    |  \__  \ |  |  \   __\  |     |  \__  \   |      < \__  \ \__  \\_  __ \/     \_/ __ \ 
-  |    |   / __ \|   Y  \  | |  |     |  |/ __ \_ |    |  \ / __ \_/ __ \|  | \/  Y Y  \  ___/ 
-  |____|  (____  /___|  /__| |__| /\__|  (____  / |____|__ (____  (____  /__|  |__|_|  /\___  >
-               \/     \/          \______|    \/          \/    \/     \/            \/     \/ 
-               __________              .__                            .__                                     
-               \______   \____    _____|__|____    ____   ______ _____|__|                                    
-                |     ___|__  \  /  ___/  \__  \  /    \ /  ___//  ___/  |                                    
-                |    |    / __ \_\___ \|  |/ __ \|   |  \\___ \ \___ \|  |                                    
-                |____|   (____  /____  >__(____  /___|  /____  >____  >__|                                    
-                              \/     \/        \/     \/     \/     \/                                        
-                     T ä h t i  j a  K ä ä r m e  P a s i a n s s i
-                     
+TÄHTI JA KÄÄRME PASIANSSI                     
                      
 TERVEHDYS JA TERVETULOA, YSTÄVÄ!
 --------------------------------
